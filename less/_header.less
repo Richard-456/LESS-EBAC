@@ -1,0 +1,29 @@
+@import '_variables';
+
+header {
+    background-color: @cor-primaria;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: @padding-header 0;
+    }
+}
+
+.menu {
+    display: flex;
+
+    li {
+        font-weight: @peso-bold;
+        margin-left: @margin-menu;
+
+        a {
+            color: @cor-texto-link;
+            text-decoration: none;
+        }
+    }
+}

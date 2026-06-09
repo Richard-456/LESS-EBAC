@@ -1,0 +1,42 @@
+@import '_variables';
+
+// ── Mapa de cores dos botões ──
+#cores {
+    .botao() { background-color: @cor-botao; }
+    .botao-hover() { background-color: @cor-botao-hover; }
+}
+
+section {
+    padding: @padding-secao 0;
+}
+
+.products {
+    margin-top: @margin-produtos;
+    display: grid;
+    grid-template-columns: repeat(3, 32.66%);
+    column-gap: @gap-colunas;
+    row-gap: @gap-linhas;
+    width: 100%;
+}
+
+.product-item {
+    img {
+        width: 100%;
+        border-radius: @borda-imagem;
+    }
+}
+
+.product-button {
+    display: block;
+    #cores.botao();
+    color: @cor-texto-link;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: @borda-botao;
+    margin-top: 8px;
+    text-decoration: none;
+
+    &:hover {
+        #cores.botao-hover();
+    }
+}

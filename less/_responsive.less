@@ -1,0 +1,23 @@
+@import '_variables';
+
+// Escaping — necessário para usar variáveis dentro de media queries no LESS
+@media screen and (max-width: @breakpoint-tablet) {
+    .container {
+        max-width: @container-tablet;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 48.5%);
+        column-gap: @gap-colunas-tablet;
+    }
+}
+
+@media screen and (max-width: @breakpoint-mobile) {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: @margin-item-mobile;
+    }
+}
